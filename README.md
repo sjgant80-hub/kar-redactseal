@@ -2,6 +2,8 @@
 
 **▶ Live, self-explaining page: https://sjgant80-hub.github.io/kar-redactseal/**
 
+This repository is a cell of the [estate genome](https://sjgant80-hub.github.io/estate-genome/): its `seed.json` and `genome/` pass the four-trait birth check on every push.
+
 Black out the secret parts of a document and release it **with a seal** that proves the redaction
 is faithful: the kept text is untouched, the removals are real, and any later disclosure of a
 removed span can be checked against the seal — right content, right length, right position —
